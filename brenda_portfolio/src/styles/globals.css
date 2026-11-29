@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* ─── Design Tokens ──────────────────────────────────────────────────────────
+   These CSS custom properties mirror the Tailwind theme and are used to style
+   third-party components (Sketchfab containers, model-viewer, lightbox) that
+   live outside React's className system. Update values here and in the
+   @theme block below to restyle the entire site.
+   ─────────────────────────────────────────────────────────────────────────── */
+:root {
+  --color-bg-primary: #0f1117;
+  --color-bg-secondary: #1a1d27;
+  --color-bg-card: #1e2130;
+  --color-accent: #6366f1;        /* indigo-500 — change this one line to rebrand */
+  --color-accent-hover: #4f46e5;  /* indigo-600 */
+  --color-text-primary: #f1f5f9;  /* slate-100 */
+  --color-text-secondary: #94a3b8; /* slate-400 */
+  --color-border: #2e3347;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --radius-card: 0.75rem;
+}
+
+/* ─── Tailwind Theme Override ────────────────────────────────────────────────
+   Single source of truth for design tokens used as Tailwind utilities.
+   e.g. bg-bg-primary, text-accent, border-border, font-display
+   ─────────────────────────────────────────────────────────────────────────── */
+@theme {
+  --color-bg-primary: #0f1117;
+  --color-bg-secondary: #1a1d27;
+  --color-bg-card: #1e2130;
+  --color-accent: #6366f1;
+  --color-accent-hover: #4f46e5;
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-border: #2e3347;
+
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-family-display: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* ─── Base Styles ────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbar Styling (subtle dark theme) ──────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+
+/* ─── Focus Ring ─────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
