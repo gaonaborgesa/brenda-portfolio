@@ -3,7 +3,7 @@ import Section from '../layout/Section'
 
 export default function Skills() {
   return (
-    <Section id="skills" title="Skills & Tools ---- **CHECK**">
+    <Section id="skills" title="Skills & Tools">
       <div className="flex flex-col gap-8">
         {skills.map((group) => (
           <div key={group.category}>
