@@ -1,3 +1,5 @@
+import { useState } from 'react'
+
 /**
  * ProjectCard — reusable card wrapper used by Models, Rigs, and Animations sections.
  *
@@ -8,6 +10,8 @@
  *   className {string}   optional  — extra classes on the card
  */
 export default function ProjectCard({ title, description, children, className = '' }) {
+  const [expanded, setExpanded] = useState(false)
+
   return (
     <article
       className={`
@@ -27,9 +31,19 @@ export default function ProjectCard({ title, description, children, className = 
         <h3 className="text-text-primary font-semibold text-lg leading-snug">
           {title}
         </h3>
-        <p className="text-text-secondary text-sm leading-relaxed">
-          {description}
-        </p>
+        <div>
+          <p
+            className={`text-text-secondary text-sm leading-relaxed ${!expanded ? 'line-clamp-4' : ''}`}
+          >
+            {description}
+          </p>
+          <button
+            onClick={() => setExpanded(prev => !prev)}
+            className="mt-1 text-accent text-xs font-medium hover:underline focus-visible:outline-none focus-visible:underline"
+          >
+            {expanded ? 'Show less' : 'Show more'}
+          </button>
+        </div>
       </div>
     </article>
   )
