@@ -1,7 +1,7 @@
 import { profile } from '../../data/projects'
 
 // LinkedIn SVG icon
-function LinkedInIcon() {
+export function LinkedInIcon() {
   return (
     <svg
       className="w-5 h-5"
@@ -55,7 +55,7 @@ export default function Footer() {
           </a>
 
           <a
-            href={profile.linkedIn}
+            href={`https://${profile.linkedIn}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-text-secondary hover:text-accent transition-colors text-sm"

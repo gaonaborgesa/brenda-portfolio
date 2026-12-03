@@ -12,7 +12,7 @@ export default function Section({ id, title, children, className = '' }) {
   return (
     <section
       id={id}
-      className={`py-20 px-4 sm:px-6 lg:px-8 ${className}`}
+      className={`py-20 px-6 sm:px-10 lg:px-16 ${className}`}
     >
       <div className="max-w-6xl mx-auto">
         {title && (

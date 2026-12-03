@@ -46,6 +46,7 @@ html {
   background-color: var(--color-bg-primary);
   color: var(--color-text-primary);
   font-family: var(--font-sans);
+  font-size: 15px;
 }
 
 body {
