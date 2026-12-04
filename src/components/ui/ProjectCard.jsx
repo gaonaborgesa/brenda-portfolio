@@ -39,6 +39,7 @@ export default function ProjectCard({ title, description, children, className = 
           </p>
           <button
             onClick={() => setExpanded(prev => !prev)}
+            aria-expanded={expanded}
             className="mt-1 text-accent text-xs font-medium hover:underline focus-visible:outline-none focus-visible:underline"
           >
             {expanded ? 'Show less' : 'Show more'}

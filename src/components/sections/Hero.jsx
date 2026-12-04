@@ -43,6 +43,7 @@ export default function Hero() {
               href={`https://${profile.linkedIn}`}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${profile.name} on LinkedIn`}
               className="px-5 py-2.5 border border-border hover:border-accent text-text-secondary hover:text-text-primary text-sm font-medium rounded-lg transition-colors"
             >
               <LinkedInIcon />
