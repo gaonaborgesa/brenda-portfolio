@@ -9,7 +9,7 @@ import { useEffect, useRef, useState } from 'react'
  * @param {boolean} triggerOnce - If true (default), stays true after first intersection
  */
 export function useIntersectionObserver(
-  options = {},
+  { rootMargin = '0px', threshold = 0.1 } = {},
   triggerOnce = true
 ) {
   const ref = useRef(null)
@@ -26,11 +26,11 @@ export function useIntersectionObserver(
       } else if (!triggerOnce) {
         setIsVisible(false)
       }
-    }, { threshold: 0.1, ...options })
+    }, { rootMargin, threshold })
 
     observer.observe(element)
     return () => observer.disconnect()
-  }, [options, triggerOnce])
+  }, [rootMargin, threshold, triggerOnce])
 
   return [ref, isVisible]
 }
