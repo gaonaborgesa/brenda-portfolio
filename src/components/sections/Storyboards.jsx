@@ -37,45 +37,13 @@ export default function Storyboards() {
               </p>
             </div>
 
-            {/* Panel thumbnail grid — click to open lightbox */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-              {sb.panels.map((panel, index) => (
-                <button
-                  key={panel.src}
-                  onClick={() => openLightbox(sb.id, index)}
-                  className="
-                    group relative aspect-[4/3] overflow-hidden
-                    rounded-lg border border-border
-                    hover:border-accent focus-visible:border-accent
-                    transition-colors cursor-pointer
-                  "
-                  aria-label={`Open panel ${index + 1}: ${panel.alt}`}
-                >
-                  <img
-                    src={panel.src}
-                    alt={panel.alt}
-                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                    loading="lazy"
-                  />
-                  {/* Panel number overlay */}
-                  <span className="
-                    absolute bottom-1.5 right-1.5
-                    bg-black/60 text-white text-xs px-1.5 py-0.5 rounded
-                    opacity-0 group-hover:opacity-100 transition-opacity
-                  ">
-                    {index + 1} / {sb.panels.length}
-                  </span>
-                </button>
-              ))}
-            </div>
-
             {/* Optional animatic video */}
             {sb.animaticVideoId && (
-              <div className="mt-6">
+              <div className="mb-6 flex flex-col items-center">
                 <p className="text-text-secondary text-xs font-semibold uppercase tracking-widest mb-3">
-                  Animatic (Optional video play-through)
+                  Animatic
                 </p>
-                <div className="max-w-2xl">
+                <div className="w-full max-w-2xl">
                   <VideoEmbed
                     videoId={sb.animaticVideoId}
                     title={`Animatic for ${sb.title}`}
@@ -83,6 +51,40 @@ export default function Storyboards() {
                 </div>
               </div>
             )}
+
+            {/* Panel thumbnail strip — single scrollable row, click to open lightbox */}
+            <div className="overflow-x-auto pb-2 -mx-1 px-1">
+              <div className="flex gap-3" style={{ width: 'max-content' }}>
+                {sb.panels.map((panel, index) => (
+                  <button
+                    key={panel.src}
+                    onClick={() => openLightbox(sb.id, index)}
+                    className="
+                      group relative flex-none w-44 aspect-[4/3] overflow-hidden
+                      rounded-lg border border-border
+                      hover:border-accent focus-visible:border-accent
+                      transition-colors cursor-pointer
+                    "
+                    aria-label={`Open panel ${index + 1}: ${panel.alt}`}
+                  >
+                    <img
+                      src={panel.src}
+                      alt={panel.alt}
+                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    {/* Panel number overlay */}
+                    <span className="
+                      absolute bottom-1.5 right-1.5
+                      bg-black/60 text-white text-xs px-1.5 py-0.5 rounded
+                      opacity-0 group-hover:opacity-100 transition-opacity
+                    ">
+                      {index + 1} / {sb.panels.length}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
         ))}
       </div>
