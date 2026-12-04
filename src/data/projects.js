@@ -87,14 +87,6 @@ export const rigs = [
     breakdownVideoId: 'DIGMPg22A-Q',    // *required
     thumbnail: '/assets/thumbnails/rig-1.jpg',    // optional
   }
-  // {
-  //   id: 'rig-2',
-  //   title: 'Rig 2 - "Title"',
-  //   description: 'Description TBD.',
-  //   sketchfabId: 'REPLACE_WITH_SKETCHFAB_MODEL_ID',
-  //   breakdownVideoId: 'REPLACE_WITH_YOUTUBE_VIDEO_ID',
-  //   thumbnail: '/assets/thumbnails/rig-2.jpg',
-  // },
 ]
 
 // ─── Animations ──────────────────────────────────────────────────────────────
@@ -108,14 +100,14 @@ export const animations = [
     id: 'anim-1',
     title: '"Casablanca" (2026)  - Dialogue',    // *required
     description: 'This project involved animating a dialogue scene using audio clips, specifically the "of all the gin joints" line from Casablanca. The goal was to pick an online rig that suited the scene and animate both body and facial movements to sync as closely as possible to the audio while matching the mood of the dialogue. I chose a Mr. Button rig because its exaggerated, slightly cartoonish proportions felt like a fun contrast to the dramatic, classic line. The main challenge was lip-syncing and timing the facial expressions. I also focused on body language—weight shifts and gesture timing—to give the character a believable emotional arc. The final result is a performance that syncs cleanly to the audio and captures the mood of the original scene.',    // *required
-    youtubeId: '4mBvxoVf8co',     // *required
+    youtubeId: 'NUM1nIj86N8',     // *required
     thumbnail: '/assets/thumbnails/anim-1.jpg',     // optional
   },
   {
     id: 'anim-2',
     title: '"I Was Adorable Once" (2026) - Dialogue',
     description: 'This project involved animating a dialogue scene using a clip from The Birdcage, specifically the "I was adorable once" line. The objective was to choose an online rig that fit the scene and then animate both body language and facial expressions to sync as closely as possible to the audio. I chose a Tom and Jerry rig because its exaggerated, slapstick style offered a fun contrast to the character\'s more earnest, comedic delivery in the clip. The main challenge was matching the lip-sync and timing so the performance felt natural rather than stiff, which required scrubbing the audio frame by frame to hit the right phonemes and emotional beats. I also focused on subtle body mechanics—shifts in posture and gesture timing—to sell the character\'s personality. The final result is an expressive performance that syncs well to the audio and captures the comedic tone of the original scene.',
-    youtubeId: 'lcgU8BmkEi0',
+    youtubeId: 'Id8lsIxIjtw',
     thumbnail: '/assets/thumbnails/anim-2.jpg',
   }
 ]
@@ -132,28 +124,24 @@ export const animations = [
 export const storyboards = [
   {
     id: 'sb-1',
-    title: 'Storyboard 1 - "Title"',    // *required
+    title: '"Magic worm Animatic" (2025)',    // *required
     description: 'Description TBD.',    // *required
     panels: [                                                 // *required — at least one panel
-      { src: '/assets/storyboards/sb-1/panel-01.jpg', alt: '1/6 panel description. TBD.' },
-      { src: '/assets/storyboards/sb-1/panel-02.jpg', alt: '2/6 panel description. TBD.' },
-      { src: '/assets/storyboards/sb-1/panel-03.jpg', alt: '3/6 panel description. TBD.' },
-      { src: '/assets/storyboards/sb-1/panel-04.jpg', alt: '4/6 panel description. TBD.' },
-      { src: '/assets/storyboards/sb-1/panel-05.jpg', alt: '5/6 panel description. TBD.' },
-      { src: '/assets/storyboards/sb-1/panel-06.jpg', alt: '6/6 panel description. TBD.' },
+      { src: '/assets/storyboards/sb-1/panel-01.jpg', alt: 'Panel 1/14' },
+      { src: '/assets/storyboards/sb-1/panel-02.jpg', alt: 'Panel 2/14' },
+      { src: '/assets/storyboards/sb-1/panel-03.jpg', alt: 'Panel 3/14' },
+      { src: '/assets/storyboards/sb-1/panel-04.jpg', alt: 'Panel 4/14' },
+      { src: '/assets/storyboards/sb-1/panel-05.jpg', alt: 'Panel 5/14' },
+      { src: '/assets/storyboards/sb-1/panel-06.jpg', alt: 'Panel 6/14' },
+      { src: '/assets/storyboards/sb-1/panel-07.jpg', alt: 'Panel 7/14' },
+      { src: '/assets/storyboards/sb-1/panel-08.jpg', alt: 'Panel 8/14' },
+      { src: '/assets/storyboards/sb-1/panel-09.jpg', alt: 'Panel 9/14' },
+      { src: '/assets/storyboards/sb-1/panel-10.jpg', alt: 'Panel 10/14' },
+      { src: '/assets/storyboards/sb-1/panel-11.jpg', alt: 'Panel 11/14' },
+      { src: '/assets/storyboards/sb-1/panel-12.jpg', alt: 'Panel 12/14' },
+      { src: '/assets/storyboards/sb-1/panel-13.jpg', alt: 'Panel 13/14' },
+      { src: '/assets/storyboards/sb-1/panel-14.jpg', alt: 'Panel 14/14'}
     ],
-    animaticVideoId: 'REPLACE_WITH_YOUTUBE_VIDEO_ID', // optional — set to null if none
+    animaticVideoId: '74W71ybUers', // optional — set to null if none
   }
-  // {
-  //   id: 'sb-2',
-  //   title: 'Storyboard 2 - "Title"',
-  //   description: 'Description TBD.',
-  //   panels: [
-  //     { src: '/assets/storyboards/sb-2/panel-01.jpg', alt: '1/4 panel description. TBD.' },
-  //     { src: '/assets/storyboards/sb-2/panel-02.jpg', alt: '2/4 panel description. TBD.' },
-  //     { src: '/assets/storyboards/sb-2/panel-03.jpg', alt: '3/4 panel description. TBD.' },
-  //     { src: '/assets/storyboards/sb-2/panel-04.jpg', alt: '4/4 panel description. TBD.' },
-  //   ],
-  //   animaticVideoId: null, // no animatic for this one
-  // },
 ]
