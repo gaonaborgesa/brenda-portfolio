@@ -51,7 +51,7 @@ export default function Footer() {
             aria-label={`Send email to ${profile.name}`}
           >
             <EmailIcon />
-            <span>{profile.email}</span>
+            <span className="hidden sm:inline">{profile.email}</span>
           </a>
 
           <a
@@ -62,7 +62,7 @@ export default function Footer() {
             aria-label={`${profile.name} on LinkedIn`}
           >
             <LinkedInIcon />
-            <span>LinkedIn</span>
+            <span className="hidden sm:inline">LinkedIn</span>
           </a>
         </div>
 
