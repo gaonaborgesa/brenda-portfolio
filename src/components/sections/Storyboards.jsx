@@ -32,7 +32,7 @@ export default function Storyboards() {
             {/* Project heading */}
             <div className="mb-5">
               <h3 className="text-text-primary font-semibold text-xl">{sb.title}</h3>
-              <p className="mt-1.5 text-text-secondary text-sm leading-relaxed max-w-2xl">
+              <p className="mt-1.5 text-text-secondary text-sm leading-relaxed">
                 {sb.description}
               </p>
             </div>
