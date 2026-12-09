@@ -1,7 +1,6 @@
 import { models } from '../../data/projects'
 import Section from '../layout/Section'
 import ProjectCard from '../ui/ProjectCard'
-import LazyEmbed from '../ui/LazyEmbed'
 
 export default function Models() {
   return (
@@ -12,13 +11,11 @@ export default function Models() {
             key={model.id}
             title={model.title}
             description={model.description}
-          >
-            <LazyEmbed
-              src={`https://sketchfab.com/models/${model.sketchfabId}/embed?autostart=0&ui_theme=dark&dnt=1`}
-              title={`Interactive 3D viewer: ${model.title}`}
-              className="w-full h-full"
-            />
-          </ProjectCard>
+            sketchfabId={model.sketchfabId}
+            youtubeId={model.youtubeId}
+            imageSrc={model.imageSrc}
+            imageAlt={model.imageAlt}
+          />
         ))}
       </div>
     </Section>
