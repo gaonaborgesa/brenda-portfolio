@@ -2,6 +2,30 @@
 
 Static personal portfolio for a new media artist. Built with Vite + React + Tailwind CSS.
 
+**Live site:** https://brenda-portfolio-pi.vercel.app/
+
+## Project Structure
+```
+src/
+  components/
+    layout/     Navbar.jsx, Footer.jsx, Section.jsx
+    sections/   Hero.jsx, Models.jsx, Rigs.jsx, Animations.jsx, Storyboards.jsx, Skills.jsx
+    ui/         LazyEmbed.jsx, VideoEmbed.jsx, ProjectCard.jsx, StoryboardLightbox.jsx
+  data/
+    projects.js — ALL content (project titles, descriptions, embed IDs, skills)
+  hooks/
+    useIntersectionObserver.js
+  styles/
+    globals.css — Tailwind @import + @theme tokens + base styles
+  App.jsx
+  main.jsx
+public/
+  assets/       about-photo.jpg, project-pics/, storyboards/
+index.html      — meta tags, Open Graph, Google Fonts (Inter)
+README.md
+```
+
+
 ## Development
 
 ```bash
@@ -12,24 +36,8 @@ npm run preview    # preview the production build locally
 ```
 
 
-
-## Updating Content
-
-All content (project titles, descriptions, embed IDs, skills) is in one file:
-
-```
-src/data/projects.js
-```
-
-See inline comments in that file for field explanations. After editing, run `npm run build` to verify, then push to deploy.
-
-## Adding Media
-
-| Media type        | Where to put it                                    |
+| Media type        |                                                    |
 |-------------------|----------------------------------------------------|
-| About photo       | `public/assets/about-photo.jpg`                    |
-| Storyboard panels | `public/assets/storyboards/{project-id}/panel-N.jpg` |
-| Thumbnails        | `public/assets/thumbnails/{id}.jpg`                |
 | 3D models         | Upload to Sketchfab, copy the model ID             |
 | Videos            | Upload to YouTube (unlisted), copy the video ID    |
 
